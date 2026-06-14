@@ -1,6 +1,6 @@
 ## Intern Details
 
-**Name:** Kanuganti Mokshith
+**Name:** Vellaturi maruthi srinivas
 
 ## Completed Tasks
 
